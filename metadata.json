@@ -1,0 +1,6 @@
+{
+  "name": "บทเรียนวิชาสังคมศึกษา ส22103 - ระบบเศรษฐกิจ",
+  "description": "เว็บแอปพลิเคชันสอนวิชาสังคมศึกษา รหัส ส22103 หน่วยการเรียนรู้ ระบบเศรษฐกิจ ในรูปแบบ Inline Checkpoint พร้อม Flashcard และระบบเสียงสังเคราะห์ (TTS)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
